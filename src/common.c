@@ -286,7 +286,7 @@ inline char* kstrdup(const char *src)
     return strdup(src);
 }
 #endif
-
+//FNV-1a
 u32 hash_32(const char* str)
 {
     u32 h = 2166136261UL;

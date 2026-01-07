@@ -122,7 +122,6 @@ void draw_line(rendering_context_t* ctx,i32 x0,i32 y0,i32 x1,i32 y1)
     for(;;)
     {
         PUT_PIXEL(ctx,x0,y0);
-        //PUT_PIXEL_RGB(ctx,x0,y0,255,255,255);
         if (x0 == x1 && y0 == y1) break;
         e2 = 2 * err;
         if (e2 >= dy)
